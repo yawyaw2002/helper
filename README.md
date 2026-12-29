@@ -1,0 +1,5 @@
+使用方法只需要把win64文件解压后就能使用了
+如果有旧的想套用在这个助手里就需要复制
+appsettings.user.json 
+appsettings.json
+这两个文件放进去win64替代他，这样就可以使用了，不用在额外设定
